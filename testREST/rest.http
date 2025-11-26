@@ -1,0 +1,35 @@
+GET http://localhost:8080/clientes
+
+####################################################
+POST http://localhost:8080/clientes
+{
+    "nome": "1",
+    "email":"1",
+    "listaPedido":[]
+}
+
+#############
+
+GET  http://localhost:8080/agencias/1
+{
+    "id": 1,
+    "nome": "Agencia BSB - Sobradinho I",
+    "razaoSocial": "Sobradinho AGENCIA BSB",
+    "cnpj": "15130254000100",
+    "endereco": {
+        "id": 1,
+        "rua": "Quadra 8",
+        "logradouro": "Conjunto D",
+        "complemento": "Lote 60",
+        "numero": 21
+    }
+}
+
+########################
+POST http://localhost:8080/teste
+Content-Type: "application/json"
+
+{
+  "nome": "Meu Teste",
+  "teste": "valor teste"
+}
